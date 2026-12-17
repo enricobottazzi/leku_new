@@ -4,7 +4,7 @@ date: 2024-05-07T15:52:00+02:00
 math: true
 ---
 
-> You can leave comments on the hackMD version of this document [here](https://hackmd.io/@summa/HygFa2eek0).
+> In its [proof-of-solvency update](https://github.com/binance/zkmerkle-proof-of-solvency/blob/main/docs/updated_proof_of_solvency_to_mitigate_dummy_user_attack.md#background), **Binance credits Enrico Bottazzi** with reporting the Dummy User Attack.
 
 This document describes a potential attack on Binance Proof of Reserves (PoR) [^bin_1][^bin_2][^bin_3] solution. 
 

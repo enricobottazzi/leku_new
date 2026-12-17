@@ -69,7 +69,7 @@
 </header>
 <section class="post-content">
 <blockquote>
-<p>You can leave comments on the hackMD version of this document <a href="https://hackmd.io/@summa/HygFa2eek0" rel="noopener noreferrer" target="_blank">here</a>.</p>
+<p>In its <a href="https://github.com/binance/zkmerkle-proof-of-solvency/blob/main/docs/updated_proof_of_solvency_to_mitigate_dummy_user_attack.md#background" rel="noopener noreferrer" target="_blank">proof-of-solvency update</a>, <strong>Binance credits Enrico Bottazzi</strong> with reporting the Dummy User Attack.</p>
 </blockquote>
 <p>This document describes a potential attack on Binance Proof of Reserves (PoR) <sup id="fnref:bin_1"><a class="footnote-ref" href="#fn:bin_1">1</a></sup><sup id="fnref:bin_2"><a class="footnote-ref" href="#fn:bin_2">2</a></sup><sup id="fnref:bin_3"><a class="footnote-ref" href="#fn:bin_3">3</a></sup> solution. </p>
 <p><strong>TL;DR</strong>: According to this attack, Binance has the ability to add dummy (non-existing) users to their userbase with an equity (positive) position in low-quality assets and a debt (negative) position in high-quality ones as long as, when converted to dollars, the net balance is greater than 0. This attack can be exploited by Binance to diminish the required on-chain reserves of high-quality assets (while increasing the required reserves of low-quality ones) and still be able to claim its solvency. If users wanted to withdraw their high-quality assets, Binance would not necessarily have these immediately at their disposal and would be required to liquidate low-quality assets. However, the liquidation may be unfeasible due to variable market conditions, exposing the user to the risk of not being able to withdraw their funds.</p>
